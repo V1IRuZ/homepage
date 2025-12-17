@@ -87,3 +87,37 @@ h6 {
 #__next {
   isolation: isolate;
 }
+
+:root {
+  --blue: #00b4d8;
+  --page-width: 1600px;
+}
+
+body {
+  background-color: #292929;
+}
+
+#page {
+  position: relative;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: var(--page-width);
+  background-color: #ffffff;
+}
+
+.header-background {
+  position: absolute;
+  background-color: var(--blue);
+  height: 700px;
+  width: var(--page-width);
+  transform: skewY(-0.3rad);
+}
+
+header {
+  background-color: var(--blue);
+  width: 1600px;
+  height: 400px;
+}
