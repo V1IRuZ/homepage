@@ -97,6 +97,8 @@ h6 {
     Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   --para-grey: #495057;
   --shadow-color: #ced4da;
+  --shadow: 8px 8px 16px var(--shadow-color);
+  --header-font: "Belgiano Serif", "Times New Roman", Times, serif;
 }
 
 body {
@@ -106,7 +108,6 @@ body {
 
 #page {
   margin: 0 auto;
-  min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -126,13 +127,13 @@ body {
   align-content: center;
 }
 
-img {
+.img img {
   box-shadow: 8px 8px 16px var(--shadow-color);
 }
 
 .name {
   position: absolute;
-  font-family: "Belgiano Serif";
+  font-family: var(--header-font);
   font-size: 72px;
   color: var(--white);
   left: 125px;
@@ -153,7 +154,7 @@ img {
   padding: 20px 0;
   font-size: 4rem;
   font-weight: 100;
-  font-family: "Belgiano Serif", "Times New Roman", Times, serif;
+  font-family: var(--header-font);
 }
 
 .about-me p {
@@ -168,5 +169,65 @@ img {
 }
 
 .icons svg {
+  display: block;
+  height: 50px;
   width: 50px;
+}
+
+/* MAIN */
+main {
+  padding: 70px;
+  width: clamp(320px, 100%, 1920px);
+  display: flex;
+  flex-direction: column;
+  align-content: flex-start;
+}
+
+main h2 {
+  font-size: 3.5rem;
+  font-family: var(--header-font);
+  font-weight: 400;
+}
+
+.my-projects {
+  display: grid;
+  gap: 48px;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 5px 5px 5px var(--shadow-color);
+}
+
+.project-card img {
+  object-fit: cover;
+}
+
+.project-info {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 10fr 1fr 1fr;
+  grid-template-rows: 1fr 2fr;
+  padding: 16px 16px 48px 16px;
+}
+
+.project-info h3 {
+  font-family: var(--header-font);
+  font-weight: 100;
+  font-size: 2rem;
+}
+
+.project-info svg {
+  width: 40px;
+  height: 40px;
+  justify-self: center;
+}
+
+.project-description {
+  font-size: 1.5rem;
+  color: var(--para-grey);
+  grid-row: 2/3;
+  grid-column: 1/4;
 }
