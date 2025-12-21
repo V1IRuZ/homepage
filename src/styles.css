@@ -90,34 +90,83 @@ h6 {
 
 :root {
   --blue: #00b4d8;
-  --page-width: 1600px;
+  --white: #ffffff;
+  --page-width: 1920px;
+  --system-ui:
+    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --para-grey: #495057;
+  --shadow-color: #ced4da;
 }
 
 body {
   background-color: #292929;
+  font-family: "Roboto", var(--system-ui);
 }
 
 #page {
-  position: relative;
   margin: 0 auto;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  max-width: var(--page-width);
-  background-color: #ffffff;
+  width: clamp(320px, 100%, 1920px);
+  background-color: var(--white);
 }
 
-.header-background {
+.introduction {
+  border: 2px solid green;
+  display: grid;
+  grid-template-columns: 640px 1fr;
+  padding: 70px;
+}
+
+.img {
+  position: relative;
+  align-content: center;
+}
+
+img {
+  box-shadow: 8px 8px 16px var(--shadow-color);
+}
+
+.name {
   position: absolute;
-  background-color: var(--blue);
-  height: 700px;
-  width: var(--page-width);
-  transform: skewY(-0.3rad);
+  font-family: "Belgiano Serif";
+  font-size: 72px;
+  color: var(--white);
+  left: 125px;
+  bottom: 20px;
+  z-index: 2;
 }
 
-header {
-  background-color: var(--blue);
-  width: 1600px;
-  height: 400px;
+.about-me {
+  margin: 40px 0;
+  padding: 40px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  box-shadow: 8px 8px 16px var(--shadow-color);
+}
+
+.about-me h1 {
+  padding: 20px 0;
+  font-size: 4rem;
+  font-weight: 100;
+  font-family: "Belgiano Serif", "Times New Roman", Times, serif;
+}
+
+.about-me p {
+  font-size: 2rem;
+  color: var(--para-grey);
+}
+
+.icons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.icons svg {
+  width: 50px;
 }
