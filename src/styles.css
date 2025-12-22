@@ -115,10 +115,11 @@ body {
   background-color: var(--white);
 }
 
+/* HEADER */
+
 .introduction {
-  border: 2px solid green;
   display: grid;
-  grid-template-columns: 640px 1fr;
+  grid-template-columns: 1fr 2fr;
   padding: 70px;
 }
 
@@ -135,7 +136,7 @@ body {
   position: absolute;
   font-family: var(--header-font);
   font-size: 72px;
-  color: var(--white);
+  font-weight: 100;
   left: 125px;
   bottom: 20px;
   z-index: 2;
@@ -175,6 +176,7 @@ body {
 }
 
 /* MAIN */
+
 main {
   padding: 70px;
   width: clamp(320px, 100%, 1920px);
@@ -231,3 +233,6 @@ main h2 {
   grid-row: 2/3;
   grid-column: 1/4;
 }
+
+/* FOOTER */
+
