@@ -109,6 +109,7 @@ body {
 #page {
   margin: 0 auto;
   display: flex;
+  gap: 72px;
   flex-direction: column;
   align-items: center;
   width: clamp(320px, 100%, 1920px);
@@ -120,7 +121,7 @@ body {
 .introduction {
   display: grid;
   grid-template-columns: 1fr 2fr;
-  padding: 70px;
+  padding: 72px;
 }
 
 .img {
@@ -178,7 +179,7 @@ body {
 /* MAIN */
 
 main {
-  padding: 70px;
+  padding: 108px 72px;
   width: clamp(320px, 100%, 1920px);
   display: flex;
   flex-direction: column;
@@ -235,4 +236,57 @@ main h2 {
 }
 
 /* FOOTER */
+
+footer {
+  width: clamp(320px, 100%, 1920px);
+  display: grid;
+  grid-template-columns: 3fr 4fr;
+  background-color: var(--blue);
+  color: var(--white);
+  padding: 64px 72px;
+  gap: 16px;
+}
+
+footer img {
+  justify-self: center;
+  height: auto;
+}
+
+.contact-me {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.contact-me h2 {
+  font-family: var(--header-font);
+  font-weight: 100;
+  font-size: 4rem;
+}
+
+.contact-me p {
+  font-size: 2rem;
+}
+
+.contact-description {
+  text-wrap: balance;
+}
+
+.phone {
+  padding-bottom: 16px;
+}
+
+.phone,
+.email{
+  display: flex;
+  gap: 16px;
+}
+
+.contact-icons {
+  display: flex;
+  gap: 32px;
+  padding: 32px 0;
+}
+
+
 
