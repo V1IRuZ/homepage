@@ -122,7 +122,7 @@ body {
 .skew {
   position: absolute;
   width: var(--page-width);
-  height: clamp(200px, 900px, 1200px);
+  height: 900px;
   background-color: var(--blue);
   transform: skew(0, -10deg) translateY(-200px);
   box-shadow: 0 5px 5px var(--shadow-color);
@@ -362,9 +362,22 @@ footer img {
     display: flex;
     flex-direction: column;
   }
+
+  footer picture {
+    display: flex;
+    justify-content: center;
+  }
 }
 
 @media (max-width: 920px) {
+  #page{
+    gap: 36px;
+  }
+
+  .skew {
+    height: 10%;
+  }
+
   .introduction {
     display: flex;
     flex-direction: column;
@@ -391,7 +404,7 @@ footer img {
   }
 
   .about-me svg {
-    width: clamp(30px, 40px, 50px)
+    width: clamp(30px, 40px, 50px);
   }
 
   .about-me .icons {
