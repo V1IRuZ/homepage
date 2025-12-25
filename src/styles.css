@@ -97,7 +97,6 @@ h6 {
     Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   --para-grey: #495057;
   --shadow-color: #ced4da;
-  --shadow: 8px 8px 16px var(--shadow-color);
   --header-font: "Belgiano Serif", "Times New Roman", Times, serif;
   --side-padding: min(72px, 5%);
   --header-font-size: clamp(2rem, 5vw + 2rem, 4rem);
@@ -269,7 +268,6 @@ footer {
 }
 
 footer img {
-  flex-shrink: 0;
   height: auto;
 }
 
@@ -344,7 +342,6 @@ footer img {
     display: block;
     margin-top: 120px;
     margin-left: 80px;
-    padding-left: 20px;
   }
 
   .about-me .icons {
@@ -410,10 +407,6 @@ footer img {
 
   footer {
     padding: var(--side-padding);
-  }
-
-  .email p {
-    font-size: 1rem;
   }
 
   .phone svg,
