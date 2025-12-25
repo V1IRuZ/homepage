@@ -120,19 +120,12 @@ body {
 
 /* HEADER */
 
-.top {
-  position: absolute;
-  width: clamp(320px, 100%, 1920px);
-  height: clamp(500px, 8%, 800px);
-  background-color: var(--blue);
-}
-
 .skew {
   position: absolute;
   width: clamp(320px, 100%, 1920px);
-  height: clamp(700px, 8%, 1000px);
+  height: clamp(900px, 10%, 1200px);
   background-color: var(--blue);
-  transform: skew(0, -10deg);
+  transform: skew(0, -10deg) translateY(-200px);
   box-shadow: 0 5px 5px var(--shadow-color);
 }
 
@@ -141,7 +134,8 @@ header {
 }
 
 .introduction {
-  display: flex;
+  display: grid;
+  grid-template-columns: 592px 1fr;
   padding: var(--side-padding);
 }
 
@@ -151,7 +145,6 @@ header {
 }
 
 .img img {
-  min-width: 592px;
   height: auto;
   box-shadow: 8px 8px 16px var(--shadow-color);
 }
@@ -312,4 +305,47 @@ footer img {
   display: flex;
   gap: 32px;
   padding: 32px 0;
+}
+
+/* MEDIA QUERIES */
+
+@media (max-width: 1704px) {
+  .name {
+    bottom: 0;
+  }
+}
+
+@media (max-width: 1564px) {
+  .name {
+    bottom: 30px;
+  }
+}
+
+@media (max-width: 1500px) {
+  .introduction {
+    display: block; 
+  }
+
+  .name {
+    text-wrap: nowrap;
+    top: 2vh;
+    left: 40vw;
+  }
+
+  .img {
+   width: 500px;
+   float: left;
+   margin-right: 20px;
+  }
+
+  .about-me {
+    display: block;
+    margin-top: 120px;
+    margin-left: 80px;
+    padding-left: 20px;
+  }
+
+  .about-me .icons {
+    display: none;
+  }
 }
